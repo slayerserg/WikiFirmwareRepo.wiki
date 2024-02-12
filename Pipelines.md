@@ -7,7 +7,7 @@ Firmware repos have 3 pipelines:
 3. on **push** into the **'release'** branch
 > Starts when one applies and merge the pull request from 'development' o 'hotfix' branches
 
-## On push to development
+## On push to 'development'
 1. Prepare and populate environment variables
 2. Checkout firmware repo (**'development'** branch)  
     a. Checkout ble repo in case of FW (**'development'** branch)
@@ -19,7 +19,7 @@ Firmware repos have 3 pipelines:
 6. Encrypt and copy binaries (without a version number) to the output folder
 7. Publich artifacts with the particular date and build number
 			
-## On pull request to release
+## On pull request to 'release'
 1. Check if source branches are **'development'** or **'hotfix'**
 2. Check that a PR name contains a **'RELEASE'** (from **'development'**) or **'HOTFIX'** (from **'hotfix'**) sign
 3. Prepare and populate environment variables
@@ -30,7 +30,7 @@ Firmware repos have 3 pipelines:
 6. Build firmware project (Production build configuration)  
     a. Build ble project in case of FW (Production build configuration)
 			
-## On push to release
+## On push to 'release'
 1. Check a build type (could be **'RELEASE'** or **'HOTFIX'**) according to a pull request title
 2. Prepare and populate environment variables including a version number
 3. Checkout firmware repo (**'release'** branch)  
