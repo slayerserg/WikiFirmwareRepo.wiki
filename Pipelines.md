@@ -1,5 +1,3 @@
-# Pipelines
-
 Firmware repos have 3 pipelines:
 		
 1. on **push** into the **'development'** branch
