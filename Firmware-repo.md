@@ -19,7 +19,7 @@ This branch should be used for everyday work, developers can fork form it prepar
 The development branch has its own pipelune build that creates artifatcs indicating current date and sequential build number.
 Build artifacts created from the development branch could be used for internal purposes like testing or self-running, but it's depricated to use them for public releases
 	
-- release
+## The 'release' branch
 	Common:
 		Delete: no
 		Force push: no
@@ -35,7 +35,7 @@ If one use wrong branch for pulling into release or wrong commit message, a pull
 After passing all checks the pull request could be merged into release, and then a new pipeline starts. During this build will be prepared build artifacts with indicating current date and release version number. These artifacts can be used fo public releases
 The release branch could not be deleted or force pushed
 
-- hotfix
+## The 'hotfix' branch
 	Common:
 		Delete: no
 		Force push: no
