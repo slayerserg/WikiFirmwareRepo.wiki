@@ -1,5 +1,3 @@
-# Branches
-
 The firmware repo has 3 main branches:
 * development
 * release
