@@ -15,4 +15,6 @@
 * After passing all checkings the PR could be merged into the 'release' branch;
 * After merging to 'release', CI/CD will prepare an auto build with a unique version number and a hotfix number for public release;
 
+Every commit after a pull request into the 'release' branch will have its own version tag and related build artifacts, which could be used to publish a release inside a GitHub repo.
+
 ![](https://i.postimg.cc/pTrYXLk0/GitFlow.png)
