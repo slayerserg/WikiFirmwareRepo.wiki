@@ -1,11 +1,11 @@
 Firmware repos have 3 pipelines:
 		
 1. on **push** into the **'development'** branch
-> Starts when one push to the development branch o merge their branch into development
+> Starts when one pushes to the 'development' branch o merges their branch into 'development'
 2. on **pull request** into the **'release'** branch
-> Starts when a pull request into the release branch is created, edited or modified (also when anything was pushed into the branch we want to merge, while the pull request is already created)
+> Starts when a pull request into the 'release' branch is created, edited or modified (also when anything was pushed into the branch one wants to merge, while the pull request is already created)
 3. on **push** into the **'release'** branch
-> Starts when one applies and merge the pull request from 'development' o 'hotfix' branches
+> Starts when one applies and merge the pull request from 'development' or 'hotfix' branches
 
 ## On push to 'development'
 1. Prepare and populate environment variables
