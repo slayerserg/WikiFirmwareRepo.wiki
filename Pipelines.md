@@ -43,4 +43,4 @@ Firmware repos have 3 pipelines:
 7. Encrypt and copy binaries (with a version number) to the output folder
 8. Put a version tag on the commit
 9. Push all merged changes to **'hotfix'** in order to make it updated
-10. Publich artifacts with the particular date and version> 
+10. Publich artifacts with the particular date and version
