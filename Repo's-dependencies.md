@@ -40,5 +40,6 @@ After that **'DirectForceDeps'** repo's pipelines will start and commit these ne
 For better working approach one can use these recomendations:
 * Push only the 'development' branch of the 'Deps' submodules to the server;
 * Use local branches forked from 'development' for testing working changes;
-* Don't forget to pull submodule's branches (e.g. 'development'), because as a rule the submodule repo is in detached HEAD state, and local branches are not up to date;
+* Don't forget to pull submodule's branches (e.g. 'development'), because as a rule the submodule repo remains in detached HEAD state, and local branches are not up to date;
 * Push commits to the 'origin/development' branch one by one, because a commit message of the head commit will be used to send changes to all other parent repos, if one pushes several commits at once, all messages except the last one will be lost in the parent repo commit history.
+* Also one can clone the 'DirectForceDeps' not as a submodule, but as a standalone repo to spectate and watch its changes in a more convinient way or use it as a regular repo to make, commit, and push changes.
