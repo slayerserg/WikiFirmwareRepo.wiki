@@ -6,7 +6,7 @@ A git submodule is a record within a host git repository that points to a specif
 
 Git submodules allow you to keep, as a subdirectory of your repository, another repository at a particular snapshot in time, in this way incorporating and tracking version history of the external code. A git submodule points to a specific commit in an external repository. It is static and only tracks specific commits, but it does not track git refs or branches and is not automatically updated when that repository is updated.
 
-Currently the firmware repos have only one depndent submodule: DirectForceDeps repo located in the Deps folder. We can consider it as a repo inside a repo, but with some restrictions that were already metioned. So, if we want to get some info abut submodule repo we can go to the 'Deps' folder and use common git commands.
+Currently the firmware repos have only one depndent submodule: **DirectForceDeps** repo located in the **'Deps'** folder. We can consider it as a repo inside a repo, but with some restrictions that were already metioned. So, if we want to get some info abut submodule repo we can go to the 'Deps' folder and use common git commands.
 
 When we call a 'git status' or 'git log' command in the directory of the submodule, we will see that the submodule repo is in the detached HEAD state. It's normal because the parent repo updates only a specific git revision for its submodules and does not track submodules git refs or branches, as it was said above:
 
