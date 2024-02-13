@@ -1,12 +1,12 @@
-### The best approach for possible GitHub workflow could be descripe with the next points:
+**The best approach for possible GitHub workflow could be descripe with the next points:**
 
-* Auto CI/CD builds of the 'release' branch should be userd for public releases;
+* Auto CI/CD builds of the 'release' branch should be userd for public releases; 
 * Auto CI/CD builds of the 'development' branch should be used internally;
 * The 'hotfix' branch should be use for quick fixes after the release;
 * Personal development branches, like 'dev1/feature1' and 'dev2/feature2' should be forked from 'development' for implementing features;
 * When work inside the personal branch is finished, it should be merged into 'development' and pushed;
 * After pushing changes to 'development', CI/CD will prepare an auto build with a unique build number for internal use;
-* When 'development' branch is ready to be merged into 'release', a pull request to the 'release' branch should be created;
+* When the 'development' branch is ready to be merged into 'release', a pull request to the 'release' branch should be created;
 * After passing all checkings the PR could be merged into the 'release' branch;
 * After merging to 'release', CI/CD will prepare an auto build with a unique version number for public release;
 * Also, the changed that were merged will be pushed to the 'hotfix' branch in order to be up to date with 'release';
