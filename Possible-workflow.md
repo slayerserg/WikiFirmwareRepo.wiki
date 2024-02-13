@@ -1,4 +1,4 @@
-**The best approach for possible GitHub workflow could be descripe with the next points:**
+**The best approach for possible GitHub workflow could be described with the next points:**
 
 * Auto CI/CD builds of the 'release' branch should be userd for public releases; 
 * Auto CI/CD builds of the 'development' branch should be used internally;
